@@ -1,0 +1,23 @@
+[
+ {
+  "pod": "pod1",
+  "created": "2026-12-24T13:19:23Z",
+  "deleted": "2026-12-24T13:53:42Z",
+  "usd_per_hour": 1.39,
+  "disk_usd": 0.01
+ },
+ {
+  "pod": "pod1b",
+  "created": "2026-12-24T20:01:52Z",
+  "deleted": "2026-12-24T20:44:27Z",
+  "usd_per_hour": 1.39,
+  "disk_usd": 0
+ },
+ {
+  "pod": "pod2",
+  "created": "2026-12-25T10:12:27Z",
+  "deleted": "2026-12-25T10:50:25Z",
+  "usd_per_hour": 1.39,
+  "disk_usd": 0
+ }
+]

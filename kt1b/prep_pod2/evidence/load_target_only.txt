@@ -1,0 +1,11 @@
+target_only: 256 experts, hidden 2048, intermediate 512, backend auto
+  method: CompressedTensorsW4A4Nvfp4MoEMethod | kernel: MarlinExperts | MARLIN | 432 MiB per layer = 16.9 GiB for 40 layers
+    w13_weight_packed (256, 1024, 1024) uint8
+    w2_weight_packed (256, 2048, 256) uint8
+    w13_weight_scale (256, 1024, 128) float8_e4m3fn
+    w2_weight_scale (256, 2048, 32) float8_e4m3fn
+    w13_weight_global_scale (256, 2) float32
+    w2_weight_global_scale (256,) float32
+    w13_input_global_scale (256, 2) float32
+    w2_input_global_scale (256,) float32
+  LOADING FAILS: AttributeError Layer language_model.model.layers.5.mlp.experts has no parameter 'w2_weight.weight_global_scale' for checkpoint weight 'language_model.model.layers.5.mlp.experts.down_proj.weight_global_scale'

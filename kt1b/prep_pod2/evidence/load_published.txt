@@ -1,0 +1,5 @@
+published: 256 experts, hidden 2048, intermediate 512, backend auto
+  method: UnquantizedFusedMoEMethod | kernel: FlashInferExperts |  | 1536 MiB per layer = 60.0 GiB for 40 layers
+    w13_weight (256, 1024, 2048) bfloat16
+    w2_weight (256, 2048, 512) bfloat16
+  LOADING FAILS: AttributeError Layer language_model.model.layers.5.mlp.experts has no parameter 'w2_weight.weight_global_scale' for checkpoint weight 'language_model.model.layers.5.mlp.experts.down_proj.weight_global_scale'

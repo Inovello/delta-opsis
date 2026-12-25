@@ -1,0 +1,103 @@
+{
+ "checked": "2026-12-25",
+ "vllm_main": "a29e776ce1705c3976f375441aec6cb2afed8f1f",
+ "github": {
+  "54974": {
+   "url": "https://github.com/vllm-project/vllm/issues/54974",
+   "kind": "issue",
+   "state": "open",
+   "created": "2026-09-02",
+   "title": "[Bug] modelopt NVFP4 MoE: mismatched w1/w3 global scales are detected, warned about, and then used anyway",
+   "sha256_of_reply": "e9ed67fbd9f089c1beeaf00b1a349d74a2b847cc8bec6131bcaafdb8e1cdc4a7"
+  },
+  "55073": {
+   "url": "https://github.com/vllm-project/vllm/pull/55073",
+   "kind": "pull request",
+   "state": "open",
+   "created": "2026-09-03",
+   "title": "[Bugfix] Reconcile mismatched NVFP4 MoE w13 global scales",
+   "sha256_of_reply": "19debed71b9b79b6c29f0a8466fb9d64e65b0532000b6c008d595ec376ed9702"
+  },
+  "68809": {
+   "url": "https://github.com/vllm-project/vllm/pull/68809",
+   "kind": "pull request",
+   "state": "open",
+   "created": "2026-11-20",
+   "title": "[Bugfix][Quantization] Fold the NVFP4 MoE gate/up global-scale mismatch into w2",
+   "sha256_of_reply": "b18ab18905b5f9f74d18e8d20c70cda589318e426e1a3a855d1e89513829c065"
+  },
+  "68147": {
+   "url": "https://github.com/vllm-project/vllm/pull/68147",
+   "kind": "pull request",
+   "state": "merged 2026-12-10",
+   "created": "2026-11-17",
+   "title": "[MoE] Support llm-compressor MoNE checkpoints with compact expert execution",
+   "sha256_of_reply": "724e488e282be43ccb5db27767fa18dd99e8d8165fec925cd9b55b3885cdb730"
+  },
+  "65534": {
+   "url": "https://github.com/vllm-project/vllm/pull/65534",
+   "kind": "pull request",
+   "state": "merged 2026-11-15",
+   "created": "2026-11-04",
+   "title": "[Core][MM] Make the multimodal encoder cache size configurable ",
+   "sha256_of_reply": "19750b773c70d0e6786b2a7e878022712019efe53198ed33bbc55b464640b899"
+  },
+  "65973": {
+   "url": "https://github.com/vllm-project/vllm/issues/65973",
+   "kind": "issue",
+   "state": "open",
+   "created": "2026-11-05",
+   "title": "[Performance]: Hybrid models with prefix caching prefill chunks above the default cudagraph capture ceiling eagerly",
+   "sha256_of_reply": "57275547f5290e3c9d7c5e7e272ee9642fc742a62f932aa436802f288fb82962"
+  },
+  "71847": {
+   "url": "https://github.com/vllm-project/vllm/pull/71847",
+   "kind": "pull request",
+   "state": "open",
+   "created": "2026-12-04",
+   "title": "[Recipe] Add Qwen4-35B-A3B NVFP4 on a single RTX 5090",
+   "sha256_of_reply": "4181851f17df18b25e2228b220dbb5ca08f853ae419f7c678eebb2b6793bee08"
+  },
+  "72244": {
+   "url": "https://github.com/vllm-project/vllm/pull/72244",
+   "kind": "pull request",
+   "state": "open",
+   "created": "2026-12-06",
+   "title": "[Recipe] Qwen4-35B-A3B: verify RTX 5090 (NVFP4 checkpoint, 498K context, tool calling)",
+   "sha256_of_reply": "f88c9c3c2ede745f272afc088d1cb40b6fb476ad6cf593c3b5af3d8041f0f8a7"
+  }
+ },
+ "files_at_that_commit_sha256": {
+  "ctm_main_today.py": "f7233d6ef44d6c694efca6d0c2b7b404dd666d93b7f876849f6d454343d560a7",
+  "ct_main_today.py": "d79dd76c6daddf11a33b73907f4c7528e1e214f7da439e8eeaf63a943d4112d2",
+  "recipe_main.yaml": "d995523a2b26be7e93cc98d35a532fcd0d16f4efa3fe3adb5765cbc9a0c02c19",
+  "re_main_today.py": "4aad2ef178816934b356828107133e993a78434c204a16e16a30fb283810b211"
+ },
+ "searches": [
+  "\"w3_weight_global_scale\"",
+  "IteraCompute",
+  "FusedMoE RoutedExperts targets compressed-tensors",
+  "nvfp4 global scale gate up mismatch",
+  "w13_weight_global_scale",
+  "\"targets\" \"FusedMoE\" nvfp4-pack-quantized",
+  "qwen4 5090",
+  "encoder-cache-size qwen4",
+  "max_prefill_cudagraph_capture_tokens qwen4",
+  "allowed-local-media-path file:// latency image"
+ ],
+ "hugging_face": "https://huggingface.co/IteraCompute/Swift-Qwen4-35B-A3B-NVFP4/discussions/1",
+ "hugging_face_discussions_2026_12_25": {
+  "IteraCompute/Agent-Venus-35BA3B-NVFP4": 0,
+  "IteraCompute/ZAYA1.5-8B-Diffusion-NVFP4": 0,
+  "IteraCompute/Sage-Evolve-35B-NVFP4": 0,
+  "IteraCompute/Swift-Qwen4-35B-A3B-NVFP4": 1,
+  "IteraCompute/clef-2-NVFP4": 0,
+  "IteraCompute/MiniCPM-V-4.7-35B-A3B-NVFP4": 0,
+  "IteraCompute/Qwen4-35B-A3B-Unbound-NVFP4": 0,
+  "IteraCompute/ThinkingCap-Qwen4-35B-A3B-NVFP4": 0,
+  "IteraCompute/Qwen3.5-122B-A10B-NVFP4": 0,
+  "IteraCompute/Qwen3.6-35B-A3B-NVFP4": 0,
+  "IteraCompute/Apriel-Agent-26B-A4B-Preview-NVFP4": 0
+ },
+ "hugging_face_note": "The one discussion (Swift) is about tensor names; the maker mentions a shared gate/up scale there and applied it to the separate Unfolded repo."
+}

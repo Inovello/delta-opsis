@@ -1,0 +1,79 @@
+{
+ "checked": "2026-12-25",
+ "what": "IteraCompute NVFP4 repos whose config targets FusedMoE: experts whose gate and up global scales differ, read from the published files by HTTP range (scan_itera_scales.py)",
+ "repos": [
+  {
+   "repo": "IteraCompute/Agent-Venus-35BA3B-NVFP4",
+   "revision": "203cc1cda17955e7299407efa61d964f47494ac7",
+   "experts": 10240,
+   "differ": 10178,
+   "max_ratio": 4.721
+  },
+  {
+   "repo": "IteraCompute/ZAYA1.5-8B-Diffusion-NVFP4",
+   "revision": "41e9947f5fd92fca368a8797e7146ff4c3fc0e10",
+   "experts": 640,
+   "differ": 635,
+   "max_ratio": 5.146
+  },
+  {
+   "repo": "IteraCompute/Sage-Evolve-35B-NVFP4",
+   "revision": "24aef67269340639d6598ca39993f3b80922869e",
+   "note": "not read, the connection kept timing out"
+  },
+  {
+   "repo": "IteraCompute/Swift-Qwen4-35B-A3B-NVFP4",
+   "revision": "da95371e84e351f8464b3160cd8f4d503bfcbdd9",
+   "experts": 10240,
+   "differ": 10159,
+   "max_ratio": 4.672
+  },
+  {
+   "repo": "IteraCompute/clef-2-NVFP4",
+   "revision": "2256ad3895322934ecdc170a57c210f590defd45",
+   "experts": 10240,
+   "differ": 10162,
+   "max_ratio": 4.691
+  },
+  {
+   "repo": "IteraCompute/MiniCPM-V-4.7-35B-A3B-NVFP4",
+   "revision": "ab6c3fa5b25422f913c9094254f530c04a40bf8f",
+   "experts": 10240,
+   "differ": 10121,
+   "max_ratio": 5.521
+  },
+  {
+   "repo": "IteraCompute/Qwen4-35B-A3B-Unbound-NVFP4",
+   "revision": "be93863c4c20f85bda3d7b30c22ec354549406d4",
+   "experts": 10240,
+   "differ": 10159,
+   "max_ratio": 4.672
+  },
+  {
+   "repo": "IteraCompute/ThinkingCap-Qwen4-35B-A3B-NVFP4",
+   "revision": "47785f7630081cab12b97779425f774f9825162e",
+   "experts": 10240,
+   "differ": 10159,
+   "max_ratio": 4.672
+  },
+  {
+   "repo": "IteraCompute/Qwen3.5-122B-A10B-NVFP4",
+   "revision": "8172a6b6e472e2f567622b8da22e46521fb71dc2",
+   "note": "not read, the connection kept timing out"
+  },
+  {
+   "repo": "IteraCompute/Qwen3.6-35B-A3B-NVFP4",
+   "revision": "f92e2dc7d93891b01a9232a8359ba19537a9afe8",
+   "experts": 10240,
+   "differ": 10134,
+   "max_ratio": 5.627
+  },
+  {
+   "repo": "IteraCompute/Apriel-Agent-26B-A4B-Preview-NVFP4",
+   "revision": "ba9556e99287d4a1f2ef63b1429785952876d580",
+   "experts": 3840,
+   "differ": 3802,
+   "max_ratio": 3.102
+  }
+ ]
+}
