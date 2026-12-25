@@ -1,6 +1,6 @@
-# Ira Finis: testing changed-region vision on a local 32 GB click model
+# Delta Opsis: testing changed-region vision on a local 32 GB click model
 
-I wanted to see if sending only the changed parts of a desktop screenshot ("Delta Vision") would make a local computer-use model fast enough to feel real-time on a single 32 GB GPU. It barely saved any time once I compared it against a slightly smaller full screen, so I stopped the project and wrote down the numbers.
+I wanted to see if sending only the changed parts of a desktop screenshot ("Delta Opsis") would make a local computer-use model fast enough to feel real-time on a single 32 GB GPU. It barely saved any time once I compared it against a slightly smaller full screen, so I stopped the project and wrote down the numbers.
 
 This repo is a finished test log from December 23 to 25, 2026. The three short GPU rentals cost about $2.68 total.
 
@@ -28,7 +28,7 @@ In the multi-turn chats that changed-region streaming needs, 0 of 20 test flows 
 
 Cutting images into patches with 8 CPU threads instead of 1 might bring the local PPM full screen down to about 285 ms. That is an estimate from timing the preprocessing step on a desktop CPU only; I never ran it on the 5090.
 
-## Why I killed Delta Vision
+## Why I killed Delta Opsis
 
 When I replayed these timings across 286 real desktop actions logged from normal Windows use, only 55% of steps could actually be sent as crops (the rest were window switches or large changes that still forced a full screen). Across the whole session, changed regions saved **31 ms per step** on average, about 10% of a full-screen step. Re-enabling image ids would raise that saving to about 70 ms, but I never proved that image ids keep click accuracy intact.
 
